@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Doce & Cia | Confeitaria em Imperatriz</title>
+<meta name="description" content="Bolos, salgados e doces da Doce & Cia, na Vila Nova, em Imperatriz. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--vin:#3d1226;--vin2:#2a0b19;--rosa:#d94a86;--rosaclaro:#f6c5d6;--man:#f4d77a;--cre:#fff6ec;--tx:#2b1520;--h:'Bowlby One',serif;--b:'Karla',sans-serif}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 var(--b);color:var(--tx);background:var(--cre)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--h);font-weight:400;line-height:1.08;letter-spacing:.005em}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:72px 0}
+.rot{display:inline-block;font:700 12.5px/1 var(--b);letter-spacing:.16em;text-transform:uppercase;color:var(--rosa);margin-bottom:14px}
+.esc .rot{color:var(--man)}
+.bt{display:inline-block;background:var(--rosa);color:#fff;font:700 16px/1 var(--b);padding:16px 24px;border-radius:6px;text-decoration:none;border:2px solid var(--rosa)}
+.bt.v{background:var(--man);border-color:var(--man);color:var(--vin)}
+.bt.o{background:transparent;border-color:var(--rosaclaro);color:var(--rosaclaro)}
+nav{position:sticky;top:0;z-index:20;background:var(--vin2);color:var(--cre)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:58px}
+nav b{font:400 18px var(--h)}
+nav a.bt{padding:10px 16px;font-size:14px}
+.topo{background:var(--vin);color:var(--cre);padding:0}
+.topo .w{display:grid;grid-template-columns:minmax(0,1fr);width:100%}
+.topo .foto img{width:100%;aspect-ratio:4/4.4;object-fit:cover}
+.topo .tx{padding:34px 20px 52px}
+.topo h1{font-size:clamp(38px,11vw,64px);margin-bottom:18px}
+.topo h1 em{font-style:normal;color:var(--man)}
+.topo p{color:#ecd3de;max-width:46ch;margin-bottom:26px}
+.bts{display:flex;gap:12px;flex-wrap:wrap}
+.faixa{background:var(--man);color:var(--vin);padding:18px 0;font:700 15px var(--b);text-align:center}
+.faixa b{font:400 22px var(--h);margin-right:8px}
+.vit h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2,.casa h2{font-size:clamp(30px,8vw,48px);margin-bottom:12px}
+.vit .sub{max-width:52ch;margin-bottom:34px;color:#5b4350}
+.cards{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
+.card{background:#fff;border-radius:8px;overflow:hidden;box-shadow:8px 8px 0 var(--rosaclaro);min-width:0}
+.card .pic img{width:100%;object-fit:cover}
+.card .tx{padding:22px 22px 26px}
+.num{font:400 15px var(--h);color:var(--rosa)}
+.card h3{font-size:25px;margin:6px 0 8px}
+.card p{margin-bottom:18px;color:#5b4350}
+.esc{background:var(--vin2);color:var(--cre)}
+.frase p{font:400 clamp(28px,7.4vw,56px)/1.15 var(--h);max-width:20ch}
+.frase .w>span{display:block;margin-top:22px;color:#ecd3de;max-width:48ch}
+.casa .grid{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.casa img{width:100%;border-radius:8px;object-fit:cover;aspect-ratio:4/3}
+.casa p{margin-bottom:14px;max-width:50ch}
+.gal .gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.g img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.g0{grid-column:1/-1}.g0 img{aspect-ratio:4/3}
+.g5{grid-column:1/-1}.g5 img{aspect-ratio:16/10}
+.dep{background:var(--rosaclaro)}
+.dep .rot{color:var(--vin)}
+.dep .l{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.dep blockquote{background:#fff;padding:26px;border-radius:8px;border-left:6px solid var(--rosa)}
+.dep blockquote p{font:500 19px/1.45 var(--b);margin-bottom:14px}
+.dep cite{font-style:normal;font-weight:700;color:var(--rosa);font-size:14px}
+.ped form{background:#fff;padding:26px;border-radius:8px;box-shadow:8px 8px 0 var(--rosaclaro);max-width:640px}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}
+legend{font:400 20px var(--h);margin-bottom:12px}
+fieldset label{display:block;padding:13px 16px;border:2px solid #ead5de;border-radius:6px;cursor:pointer;font-weight:500}
+label:has(input[type=checkbox]:checked){background:var(--vin);border-color:var(--vin);color:var(--cre)}
+label:has(:focus-visible){outline:3px solid var(--rosa);outline-offset:2px}
+input[type=checkbox]{margin-right:10px;accent-color:var(--rosa)}
+form>label{display:block;font-weight:700;margin-bottom:6px}
+input[type=text]{width:100%;padding:13px;border:2px solid #ead5de;border-radius:6px;font:inherit;margin-bottom:18px}
+[data-msg]{background:var(--cre);padding:14px;border-radius:6px;margin-bottom:18px;font-size:15px}
+.duv details{border-bottom:2px solid #ead5de;padding:18px 0}
+.duv summary{font:700 18px var(--b);cursor:pointer}
+.duv details p{margin-top:10px;color:#5b4350;max-width:60ch}
+.hor .grid{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+.hor ul{list-style:none;padding:0}
+.hor li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #6a2e47}
+.hor p{margin-bottom:10px}
+footer{background:var(--vin2);color:#cdb2bf;padding:30px 0 120px;font-size:14px;border-top:1px solid #4d1d33}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+.fixo .bt{display:block;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+@media(min-width:860px){
+ section{padding:104px 0}
+ .topo .w{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px;width:100%}
+ .topo .foto{order:2}.topo .foto img{height:100%;aspect-ratio:auto;min-height:640px}
+ .topo .tx{order:1;padding:80px 56px 80px max(20px,calc((100vw - 1120px)/2));align-self:center}
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .casa .grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:56px}
+ .gal .gr{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .g0{grid-column:span 2;grid-row:span 2}.g0 img{aspect-ratio:auto;height:100%}
+ .g5{grid-column:span 2}
+ .dep .l{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .hor .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fixo{display:none}
+}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style></head><body>
+<nav><div class="w"><b>Doce &amp; Cia</b><a data-btn data-botao-topo class="bt" href="https://wa.me/5599981769914?text=Oi%2C%20Doce%20%26%20Cia%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></nav>
+<header class="topo"><div class="w">
+<div class="foto"><img src="img/bolo-flor.jpg" alt="Bolo decorado com flor de pasta e borboletas" style="object-position:50% 40%"></div>
+<div class="tx"><span class="rot" style="color:var(--man)" data-abre="0">Confeitaria em Imperatriz</span>
+<h1 data-abre="1">Bolo, salgado e doce <em>para a sua mesa</em></h1>
+<p data-abre="2">Bolos decorados, salgados assados e potinhos da Doce &amp; Cia, na Vila Nova. Escolha pelo site e mande o pedido direto no WhatsApp.</p>
+<div class="bts" data-abre="3" data-cta-topo><a data-btn class="bt v" href="https://wa.me/5599981769914?text=Oi%2C%20Doce%20%26%20Cia%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Fazer meu pedido</a><a data-btn class="bt o" href="#vitrine">Ver a vitrine</a></div></div>
+</div></header>
+<div class="faixa"><b>4,6</b> nota no Google · 150 avaliações</div>
+<section class="vit" id="vitrine"><div class="w"><span class="rot">Vitrine</span><h2>O que sai da Doce &amp; Cia</h2><p class="sub">Toque em pedir e a mensagem já vai pronta no WhatsApp. Valor e prazo, a casa responde na conversa.</p>
+<div class="cards">
+<article class="card c1"><div class="pic"><img src="img/bolo-flor.jpg" alt="Bolo decorado com flores" loading="lazy" style="aspect-ratio:4 / 5"></div><div class="tx"><span class="num">01</span><h3>Bolo decorado com flores</h3><p>Flor de pasta em rosa e amarelo, borboletas brilhantes no topo.</p><a data-btn class="bt" href="https://wa.me/5599981769914?text=Oi%2C%20Doce%20%26%20Cia%21%20Vim%20pelo%20site%20e%20quero%20encomendar%20um%20bolo%20decorado%20com%20flores.%20Qual%20o%20valor%20e%20o%20prazo%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card c2"><div class="pic"><img src="img/bolo-choc.jpg" alt="Bolo de chocolate com morango" loading="lazy" style="aspect-ratio:4 / 5"></div><div class="tx"><span class="num">02</span><h3>Bolo de chocolate com morango</h3><p>Cobertura de chocolate escorrendo, morangos e bolinhas no topo.</p><a data-btn class="bt" href="https://wa.me/5599981769914?text=Oi%2C%20Doce%20%26%20Cia%21%20Vim%20pelo%20site%20e%20quero%20o%20bolo%20de%20chocolate%20com%20morango.%20Qual%20o%20valor%20e%20o%20prazo%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card c3"><div class="pic"><img src="img/salgados.jpg" alt="Salgados assados" loading="lazy" style="aspect-ratio:4 / 3"></div><div class="tx"><span class="num">03</span><h3>Salgados assados</h3><p>Coxinhas, folhados e bolinhas na estufa, prontos para levar.</p><a data-btn class="bt" href="https://wa.me/5599981769914?text=Oi%2C%20Doce%20%26%20Cia%21%20Vim%20pelo%20site%20e%20quero%20salgados%20assados.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card c4"><div class="pic"><img src="img/cesta.jpg" alt="Cesta de potinhos" loading="lazy" style="aspect-ratio:4 / 5"></div><div class="tx"><span class="num">04</span><h3>Cesta de potinhos</h3><p>Potinhos com a etiqueta da casa, num cesto com laço.</p><a data-btn class="bt" href="https://wa.me/5599981769914?text=Oi%2C%20Doce%20%26%20Cia%21%20Vim%20pelo%20site%20e%20quero%20saber%20da%20cesta%20de%20potinhos.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card c5"><div class="pic"><img src="img/mesa-doces.jpg" alt="Mesa de doces e salgadinhos" loading="lazy" style="aspect-ratio:4 / 3"></div><div class="tx"><span class="num">05</span><h3>Mesa de doces e salgadinhos</h3><p>Biscoitos, salgadinhos e doces numa mesa posta com flores.</p><a data-btn class="bt" href="https://wa.me/5599981769914?text=Oi%2C%20Doce%20%26%20Cia%21%20Vim%20pelo%20site%20e%20quero%20montar%20uma%20mesa%20para%20uma%20festa.%20Como%20funciona%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card c6"><div class="pic"><img src="img/bolo-mesa.jpg" alt="Bolo de mesa" loading="lazy" style="aspect-ratio:4 / 3"></div><div class="tx"><span class="num">06</span><h3>Bolo de mesa</h3><p>Bolo coberto, servido na travessa com as pinças.</p><a data-btn class="bt" href="https://wa.me/5599981769914?text=Oi%2C%20Doce%20%26%20Cia%21%20Vim%20pelo%20site%20e%20quero%20um%20bolo%20para%20a%20mesa.%20Qual%20o%20valor%20e%20o%20prazo%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+</div></div></section>
+<section class="esc frase"><div class="w"><span class="rot">Tudo no mesmo lugar</span><p data-palavras>Bolo, salgadinho e doce da festa numa conversa só.</p><span>Uma cliente contou no Google que encontra tudo de uma festinha na casa: salgadinhos, doces e o bolo.</span></div></section>
+<section class="casa"><div class="w"><span class="rot">A casa</span><h2>Na R. Tiradentes, Vila Nova</h2><div class="grid"><div><p>A Doce &amp; Cia fica na R. Tiradentes, 221-313, na Vila Nova, em Imperatriz. Abre cedo, às 6h, de segunda a sábado, e fecha às 22h. No domingo, das 6h às 18h.</p><p>Além dos bolos e salgados, a loja tem prateleiras com outros produtos para levar junto.</p></div><div data-entra="foto"><div class="pic"><img src="img/loja-r.jpg" alt="Prateleiras da loja Doce & Cia" style="aspect-ratio:4/3;object-fit:cover"></div></div></div></div></section>
+<section class="gal"><div class="w"><span class="rot">Galeria</span><h2>Mais de perto</h2><div class="gr" style="margin-top:28px"><div class="g g0"><img src="img/flor-perto.jpg" alt="Flor de pasta no bolo" loading="lazy"></div><div class="g g1"><img src="img/morango.jpg" alt="Morangos no bolo de chocolate" loading="lazy"></div><div class="g g2"><img src="img/salgados-esq.jpg" alt="Salgados assados" loading="lazy"></div><div class="g g3"><img src="img/potes.jpg" alt="Potinhos com etiqueta Doce & Cia" loading="lazy"></div><div class="g g4"><img src="img/biscoitos.jpg" alt="Biscoitos na mesa" loading="lazy"></div><div class="g g5"><img src="img/mesa-topo.jpg" alt="Mesa posta com flores" loading="lazy"></div></div></div></section>
+<section class="dep"><div class="w"><span class="rot">Quem já pediu</span><h2>O que dizem no Google</h2><div class="l" style="margin-top:28px">
+<blockquote><p>Bom atendimento, e preço excelente.</p><cite>Henning L. no Google</cite></blockquote>
+<blockquote><p>Bolo muito saboroso, todos adoraram, na próxima vez pedirei no estabelecimento com toda certeza.</p><cite>Francisco de Assis L. no Google</cite></blockquote>
+<blockquote><p>a dona é uma mulher, simples , educada e gentil</p><cite>Thiego M. no Google</cite></blockquote></div></div></section>
+<section class="ped esc"><div class="w"><span class="rot">Monte o pedido</span><h2>O que vai hoje?</h2><p style="margin-bottom:26px;color:#ecd3de">Marque o que quer, escreva um detalhe e envie. A mensagem sai pronta.</p>
+<form style="color:var(--tx)" data-pedido="5599981769914" data-oi="Oi, Doce & Cia! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Qual o valor e o prazo?">
+<fieldset><legend>Escolha</legend>
+<label><input type="checkbox" value="um bolo decorado" checked>Bolo decorado</label>
+<label><input type="checkbox" value="bolo de chocolate com morango">Bolo de chocolate com morango</label>
+<label><input type="checkbox" value="salgados assados">Salgados assados</label>
+<label><input type="checkbox" value="uma cesta de potinhos">Cesta de potinhos</label>
+<label><input type="checkbox" value="uma mesa de doces e salgadinhos">Mesa de doces e salgadinhos</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Doce & Cia! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5599981769914" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="w"><span class="rot">Dúvidas</span><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Escolha acima e toque em enviar. A conversa abre no WhatsApp da Doce &amp; Cia com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp. O valor depende do que você escolher.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sábado, das 6h às 22h. Domingo, das 6h às 18h.</p></details>
+<details><summary>Dá para ir até a loja?</summary><p>Dá. Fica na R. Tiradentes, 221-313, Vila Nova, Imperatriz.</p></details>
+<details><summary>Fazem entrega?</summary><p>Pergunte no WhatsApp.</p></details></div></section>
+<section class="hor esc"><div class="w"><span class="rot">Horário e endereço</span><h2>Venha ou chame</h2><div class="grid">
+<ul><li><span>Segunda a sábado</span><b>6h às 22h</b></li><li><span>Domingo</span><b>6h às 18h</b></li></ul>
+<div><p>R. Tiradentes, 221-313<br>Vila Nova, Imperatriz - MA, 65912-170</p><p>WhatsApp: (99) 98176-9914</p><a data-btn class="bt v" href="https://wa.me/5599981769914?text=Oi%2C%20Doce%20%26%20Cia%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></div></div></section>
+<footer><div class="w">Doce &amp; Cia · Confeitaria · Imperatriz, MA</div></footer>
+<div class="fixo"><a data-btn class="bt" href="https://wa.me/5599981769914?text=Oi%2C%20Doce%20%26%20Cia%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>(function(){var f=document.querySelector('.fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
